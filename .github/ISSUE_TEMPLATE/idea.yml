@@ -1,0 +1,8 @@
+name: Suggest something
+description: A file type or feature you are missing
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What are you missing, and what would you use it for?
+    validations: { required: true }

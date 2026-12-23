@@ -1,0 +1,25 @@
+name: Report a problem
+description: Something does not work, or a file does not open
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read what you write here. Please leave out personal and confidential data.
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Tool
+      options: [Workbench for R, Stat Peek, Event Log Peek, Pickle Peek, Graphwalk, The website]
+    validations: { required: true }
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Of the plugin, your editor and your operating system
+      placeholder: Stat Peek 0.9.0, PyCharm 2026.3.2, Windows 11
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. Include the exact text of any message.
+    validations: { required: true }

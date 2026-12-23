@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask privately
+    url: https://maxstudio-dev.github.io/support.html
+    about: Write an email if your question should not be public. Use this for security problems too.

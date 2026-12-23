@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pickle Peek | MaxStudio</title>
+<meta name="description" content="See what is in a Python pickle without running it.">
+<link rel="canonical" href="https://maxstudio-dev.github.io/pickle-peek.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MaxStudio">
+<meta property="og:title" content="Pickle Peek | MaxStudio">
+<meta property="og:description" content="See what is in a Python pickle without running it.">
+<meta property="og:url" content="https://maxstudio-dev.github.io/pickle-peek.html">
+<meta property="og:image" content="https://maxstudio-dev.github.io/img/share.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="MaxStudio: open the files your code editor can’t">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1f43">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="mark" href="index.html">MaxStudio</a><nav aria-label="Main"><a href="index.html#files">File types</a><a href="index.html#tools">Tools</a><a href="support.html">Support</a></nav></header>
+<main id="main">
+
+<section class="lead tool"><div class=words><h1>Pickle Peek</h1><p>Click a pickle file to see the DataFrame, array or model inside. Loading a pickle in Python can run any code the file contains. Pickle Peek only reads it.</p></div><figure><img src="img/pickle-table.png" width="1312" height="792" alt="A pandas DataFrame with 48,210 rows."><figcaption>A pandas DataFrame with 48,210 rows.</figcaption></figure></section>
+<div class="body"><section><h2>What you can do</h2><ul><li>Sort and filter tables, also in large files.</li><li>Look inside dictionaries, models and checkpoints, then open any table or array in them.</li><li>See which Python names a file would import, with a warning for names that can run code.</li><li>Copy cells, or save the view as CSV.</li></ul><h2>What it opens</h2><table class=small><tbody><tr><th scope=row><span>.pkl</span> <span>.pickle</span> <span>.pck</span></th><td>Python pickles</td></tr><tr><th scope=row><span>.joblib</span></th><td>joblib files and scikit-learn models</td></tr><tr><th scope=row><span>.npy</span> <span>.npz</span></th><td>NumPy arrays</td></tr><tr><th scope=row><span>.pt</span> <span>.pth</span> <span>.ckpt</span></th><td>PyTorch checkpoints</td></tr></tbody></table></section>
+<section><h2>Good to know</h2><ul><li>The list of names is not a virus scan. A file without warnings can still be harmful to load in Python.</li><li>Your own classes show their saved attributes, not values that only your code could work out.</li><li>joblib files compressed with lzma, bz2 or lz4 cannot be opened.</li></ul><h2>Where to get it</h2><dl class=get><dt>PyCharm, IntelliJ IDEA and the other JetBrains IDEs, 2025.3 or later</dt><dd>Not released yet. It will be on the JetBrains Marketplace.</dd><dt>Visual Studio Code 1.90 or later</dt><dd>Not released yet. It will be on the Visual Studio Marketplace.</dd></dl></section></div>
+<section class="second"><figure><img src="img/pickle-model.png" width="1312" height="792" alt="Inside a PyTorch checkpoint." loading=lazy><figcaption>Inside a PyTorch checkpoint.</figcaption></figure></section>
+<section class="plain"><p class=dim>Not connected with the Python Software Foundation, pandas, NumPy, scikit-learn or PyTorch. All data in the pictures is invented.</p></section>
+</main>
+<footer>
+<p>© 2026 MaxStudio</p>
+<nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="license.html">License</a></nav>
+</footer>
+</body>
+</html>

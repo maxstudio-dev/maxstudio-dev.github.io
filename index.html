@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MaxStudio: plugins for JetBrains IDEs and VS Code</title>
+<meta name="description" content="Plugins that open statistics files, Windows event logs, Python pickles and Graphviz graphs in your code editor, and run R.">
+<link rel="canonical" href="https://maxstudio-dev.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MaxStudio">
+<meta property="og:title" content="MaxStudio: plugins for JetBrains IDEs and VS Code">
+<meta property="og:description" content="Plugins that open statistics files, Windows event logs, Python pickles and Graphviz graphs in your code editor, and run R.">
+<meta property="og:url" content="https://maxstudio-dev.github.io/">
+<meta property="og:image" content="https://maxstudio-dev.github.io/img/share.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="MaxStudio: open the files your code editor can’t">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1f43">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="mark" href="index.html">MaxStudio</a><nav aria-label="Main"><a href="index.html#files">File types</a><a href="index.html#tools">Tools</a><a href="support.html">Support</a></nav></header>
+<main id="main">
+
+<section class="lead">
+<div class=words><h1>Open the files your code editor can’t</h1>
+<p>MaxStudio makes plugins for JetBrains IDEs and Visual Studio Code. Four of them open files that usually need another program: survey data, Windows event logs, Python pickles and large graphs. The fifth runs R.</p></div>
+<figure><img src="img/stat-data.png" width="1312" height="792" alt="Stat Peek showing an SPSS survey as a table, with a label under each column name"><figcaption>An SPSS file in PyCharm, opened with <a href="stat-peek.html">Stat Peek</a>. The survey is invented.</figcaption></figure>
+</section>
+<section id="files" class="files">
+<div class=bar><h2>Which file do you have?</h2><p class=find hidden><label for=q>File ending or program</label><input id=q type=search autocomplete=off spellcheck=false placeholder=".sav"></p></div>
+<table><thead><tr><th scope=col>File ending</th><th scope=col>What it is</th><th scope=col>Opens with</th><th scope=col class=w>Works in</th></tr></thead><tbody><tr data-k=".sav .zsav spss data stat peek"><th scope=row><span>.sav</span> <span>.zsav</span></th><td>SPSS data</td><td><a href="stat-peek.html">Stat Peek</a></td><td class=w>JetBrains IDEs, VS Code</td></tr><tr data-k=".dta stata data stat peek"><th scope=row><span>.dta</span></th><td>Stata data</td><td><a href="stat-peek.html">Stat Peek</a></td><td class=w>JetBrains IDEs, VS Code</td></tr><tr data-k=".sas7bdat sas datasets stat peek"><th scope=row><span>.sas7bdat</span></th><td>SAS datasets</td><td><a href="stat-peek.html">Stat Peek</a></td><td class=w>JetBrains IDEs, VS Code</td></tr><tr data-k=".xpt sas transport files stat peek"><th scope=row><span>.xpt</span></th><td>SAS transport files</td><td><a href="stat-peek.html">Stat Peek</a></td><td class=w>JetBrains IDEs, VS Code</td></tr><tr data-k=".rds .rdata .rda r data stat peek"><th scope=row><span>.rds</span> <span>.RData</span> <span>.rda</span></th><td>R data</td><td><a href="stat-peek.html">Stat Peek</a></td><td class=w>JetBrains IDEs, VS Code</td></tr><tr data-k=".mat matlab data, up to version 7.2 stat peek"><th scope=row><span>.mat</span></th><td>MATLAB data, up to version 7.2</td><td><a href="stat-peek.html">Stat Peek</a></td><td class=w>JetBrains IDEs, VS Code</td></tr><tr data-k=".evtx windows event logs event log peek"><th scope=row><span>.evtx</span></th><td>Windows event logs</td><td><a href="event-log-peek.html">Event Log Peek</a></td><td class=w>JetBrains IDEs, VS Code</td></tr><tr data-k=".pkl .pickle .pck python pickles pickle peek"><th scope=row><span>.pkl</span> <span>.pickle</span> <span>.pck</span></th><td>Python pickles</td><td><a href="pickle-peek.html">Pickle Peek</a></td><td class=w>JetBrains IDEs, VS Code</td></tr><tr data-k=".joblib joblib files and scikit-learn models pickle peek"><th scope=row><span>.joblib</span></th><td>joblib files and scikit-learn models</td><td><a href="pickle-peek.html">Pickle Peek</a></td><td class=w>JetBrains IDEs, VS Code</td></tr><tr data-k=".npy .npz numpy arrays pickle peek"><th scope=row><span>.npy</span> <span>.npz</span></th><td>NumPy arrays</td><td><a href="pickle-peek.html">Pickle Peek</a></td><td class=w>JetBrains IDEs, VS Code</td></tr><tr data-k=".pt .pth .ckpt pytorch checkpoints pickle peek"><th scope=row><span>.pt</span> <span>.pth</span> <span>.ckpt</span></th><td>PyTorch checkpoints</td><td><a href="pickle-peek.html">Pickle Peek</a></td><td class=w>JetBrains IDEs, VS Code</td></tr><tr data-k=".dot .gv graphviz graphs graphwalk"><th scope=row><span>.dot</span> <span>.gv</span></th><td>Graphviz graphs</td><td><a href="graphwalk.html">Graphwalk</a></td><td class=w>JetBrains IDEs, VS Code</td></tr><tr data-k=".r r scripts workbench for r"><th scope=row><span>.R</span></th><td>R scripts</td><td><a href="workbench-for-r.html">Workbench for R</a></td><td class=w>JetBrains IDEs</td></tr></tbody></table>
+<p id=none role=status></p>
+</section>
+<section id="tools" class="tools"><h2>The tools</h2><article>
+<a class="shot workbench-for-r" href="workbench-for-r.html" tabindex=-1 aria-hidden=true><img src="img/r-plots.png" width="1482" height="931" alt="" loading=lazy></a>
+<div><h3><a href="workbench-for-r.html">Workbench for R</a></h3><p class=short>Run R line by line, with plots, variables and tables beside the code.</p><p>Press Ctrl+Enter to run the statement at the caret and move to the next one. Plots, variables and data frames appear beside the script, and the console keeps your session alive.</p><p class=dim>JetBrains IDEs</p></div>
+</article><article>
+<a class="shot stat-peek" href="stat-peek.html" tabindex=-1 aria-hidden=true><img src="img/stat-data.png" width="1312" height="792" alt="" loading=lazy></a>
+<div><h3><a href="stat-peek.html">Stat Peek</a></h3><p class=short>Read SPSS, Stata, SAS, R and MATLAB data without those programs.</p><p>Click a data file to see its rows, with the variable labels under the column names. Turn on labels to read “Mostly” where the file stores a 4.</p><p class=dim>JetBrains IDEs, VS Code</p></div>
+</article><article>
+<a class="shot event-log-peek" href="event-log-peek.html" tabindex=-1 aria-hidden=true><img src="img/event-list.png" width="1312" height="792" alt="" loading=lazy></a>
+<div><h3><a href="event-log-peek.html">Event Log Peek</a></h3><p class=short>Search Windows event logs as a table.</p><p>Click an .evtx file to see its events with time, event ID, level, source and data. Search for a user name, an address or an ID, and open any event to read it in full.</p><p class=dim>JetBrains IDEs, VS Code</p></div>
+</article><article>
+<a class="shot pickle-peek" href="pickle-peek.html" tabindex=-1 aria-hidden=true><img src="img/pickle-table.png" width="1312" height="792" alt="" loading=lazy></a>
+<div><h3><a href="pickle-peek.html">Pickle Peek</a></h3><p class=short>See what is in a Python pickle without running it.</p><p>Click a pickle file to see the DataFrame, array or model inside. Loading a pickle in Python can run any code the file contains. Pickle Peek only reads it.</p><p class=dim>JetBrains IDEs, VS Code</p></div>
+</article><article>
+<a class="shot graphwalk" href="graphwalk.html" tabindex=-1 aria-hidden=true><img src="img/graph-part.png" width="1475" height="900" alt="" loading=lazy></a>
+<div><h3><a href="graphwalk.html">Graphwalk</a></h3><p class=short>Find your way in Graphviz graphs with thousands of nodes.</p><p>See a .dot file as a picture beside its text. Search for a node, follow its connections, or draw only the part around it and leave the other thousands out. Graphviz is included.</p><p class=dim>JetBrains IDEs, VS Code</p></div>
+</article></section>
+<section class="plain"><h2>What they don’t do</h2><p>None of the tools needs an account, shows advertising or collects anything about you. They make no network requests of their own, so your files stay on your computer. More under <a href="privacy.html">Privacy</a>.</p></section>
+<script src="finder.js"></script>
+</main>
+<footer>
+<p>© 2026 MaxStudio</p>
+<nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="license.html">License</a></nav>
+</footer>
+</body>
+</html>
